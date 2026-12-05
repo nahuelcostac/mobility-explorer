@@ -17,7 +17,9 @@ Es un modelo educativo y simplificado (cinemática principalmente en el plano sa
 
 ## Uso
 
-Sin compilación ni servidor: abre `index.html` en el navegador (necesita WebGL). Three.js va incluido en `vendor/`, así que funciona sin conexión. Los datos se guardan en el propio navegador y se pueden exportar/importar como JSON.
+**Pruébala online:** https://nahuelcostac.github.io/mobility-explorer/
+
+O en local, sin compilación ni servidor: abre `index.html` en el navegador (necesita WebGL). Three.js va incluido en `vendor/`, así que funciona sin conexión. Los datos se guardan en el propio navegador y se pueden exportar/importar como JSON.
 
 ## Estructura
 
